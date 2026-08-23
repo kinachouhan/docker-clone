@@ -1,8 +1,8 @@
-import java.util.Date
+import java.util.Date;
 
 public class Main {
     public static void main(String[] args) {
         Date currentDate = new Date();
-        System.out.printIn("Hello, DOcker! Current date: "+ currentDate)
+        System.out.printIn("Hello, DOcker! Current date: "+ currentDate);
     }
 }
